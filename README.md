@@ -117,6 +117,23 @@ The following core functionalities have been tested:
 - Campus: Tapah, Perak
 - Project Type: Group Assignment
 
+## My Role & Contributions
+
+**Role: Lead Developer**
+
+As the developer responsible for the system implementation, my contributions included:
+
+- Designing the overall program structure and system workflow.
+- Developing the customer and staff modules.
+- Implementing reservation management functionalities (CRUD).
+- Developing automated payment, discount and tax calculations.
+- Implementing file handling and persistent data storage.
+- Developing sales reports and booking performance analysis.
+- Integrating, debugging and testing the system.
+- Preparing project documentation and GitHub repository.
+
+This project was completed as a group assignment, with my primary responsibility focused on software development and system implementation.
+
 ## Acknowledgements
 
 Special thanks to all group members and our course lecturer for their contributions and guidance throughout the development of this project.
