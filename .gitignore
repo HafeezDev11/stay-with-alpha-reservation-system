@@ -1,0 +1,18 @@
+# Compiled executable files
+*.exe
+*.o
+*.obj
+
+# VS Code configuration
+.vscode/
+
+# Reservation data and customer information
+reservation.txt
+reservation_data.txt
+
+# Debug files
+*.log
+*.pdb
+
+# Generated report
+report.txt
