@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Stay%20With%20Alpha%20Reservation%20Banner.png" alt="Stay With Alpha" width="100%">
+</p>
+
 # Stay With Alpha – Reservation Management System
 
 ![Language](https://img.shields.io/badge/Language-C++-00599C?logo=cplusplus)
